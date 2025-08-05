@@ -1,0 +1,5 @@
+   server.js -> app.js -> ClienteRouter.js -> clienteController.js ->
+   clienteService.js -> clienteRepository.js -> db.js
+
+   npm i express nodemon mysql2 body-parser cors
+   npm i init -y   
